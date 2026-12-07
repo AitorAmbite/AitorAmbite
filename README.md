@@ -1,97 +1,56 @@
-<h2 align="center">Hello there! I'm Aitor👋</h2>
+<p align="center">
+  <img src="banner.png" alt="Aguacate Furioso: C# / Go / Homelab" width="100%">
+</p>
 
+# 👋 Hola, soy un tío con demasiados proyectos y poco tiempo
 
-### :shipit: About me!
-I'm currently working as fullstack web developer but i want to be a fulltime backend developer.
+Desarrollador de C#/.NET de día, domador de servidores de noche.
 
-- 🏢 I'm currently working at [mentta](https://mentta.com/)
-- 📑 I'm currently learning **Go**
-- 💻 Connect with me on [linkedin](https://www.linkedin.com/in/aitor-ambite-boix-3070bb15b/)
-- 🌍 Living in Spain, but i would love to move to Canada someday!
+```
+usuario@cachyos
+---------------
+OS:      CachyOS (Arch, pero con prisa)
+WM:      niri (Wayland, 2 monitores)
+GPU:     RTX 3070 (8 GB, que se queda corta enseguida)
+Hobby:   "una cosita rápida" que acaba siendo un proyecto de 3 meses
+```
 
-### Tech
+---
 
-> <h4>Tech i use at work (or know)</h4>
-<table>
-  <tr>
-    <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/dotnet.svg" width="48" height="48" alt=".net" />
-      </a>
-      <br>.net
-    </td>
-        <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/csharp.svg" width="48" height="48" alt="C#" />
-      </a>
-      <br>C#&nbsp;
-    </td>
-    <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/javascript.svg" width="48" height="48" alt="JavaScript" />
-      </a>
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/bootstrap.svg" width="48" height="48" alt="Bootstrap" />
-      </a>
-      <br>Bootstrap
-    </td>
-    <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/sass.svg" width="48" height="48" alt="Sass" />
-      </a>
-      <br>Sass
-    </td>
-    <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/git.svg" width="48" height="48" alt="git" />
-      </a>
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/mysql.svg" width="48" height="48" alt="mysql" />
-      </a>
-      <br>MySql
-    </td>
-        <td align="center" width="96">
-      <a href="#aitor">
-        <img src="./img/sqlserver.svg" width="48" height="48" alt="sqlserver" />
-      </a>
-      <br>Sql Server
-    </td>
-</table>
+## 🏠 Homelab
 
-> <h4>Tech i'm learning</h4>
+> *Vivo con dos compañeros de piso: un **Dell R730** y un **Cisco C240 M5**.*
+> *El Dell es majo. El Cisco tiene opiniones sobre lo que significa «silencioso».*
 
-<table>
-  <tr>
-    <td width="96">
-      <a href="#aitor">
-        <img src="./img/golang.svg" href="#aitor" width="48" height="48" alt="golang">
-      </a>
-      <br>Go
-    </td>
-    <td width="96">
-      <a href="#aitor">
-        <img src="./img/docker.svg" href="#aitor" width="48" height="48" alt="docker">
-      </a>
-      <br>docker
-    </td>
-  </tr>
-</table>
-<!--
-**AitorAmbite/AitorAmbite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
+| Compi | Rol | Carácter |
+|---|---|---|
+| **Dell PowerEdge R730** | Servidor de batalla | Ruidoso, pero con educación |
+| **Cisco UCS C240 M5** | Servidor de batalla n.º 2 | Cuando arranca, se entera el vecindario. El ventilador no pide permiso |
+| **NAS viejuno** | Almacenamiento | Antiguo, aguanta |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Todo en **Docker**. Sin GPU en el servidor: CPU y fe.
+
+---
+
+## 🛠️ Stack
+
+**Backend:** C# (.NET 10) · Clean Architecture · DDD · MediatR + CQRS · EF Core · Go y Rust cuando toca
+
+**Frontend:** Vue 3 · Pinia · Tailwind v4
+
+**Infra:** Docker · Proxmox · GitLab CI · Coolify · Nginx · Cloudflare
+
+---
+
+## 🧪 En lo que ando
+
+- 🖼️ Framework de UI propio para Linux, renderizado en GPU con C#
+- 🖥️ Mi propio Termix (cliente SSH de escritorio) en Go + Wails v3
+- ⌨️ Config de mi teclado Weikav D75 desde Linux, porque la app oficial solo existe para Windows
+- 🐈 Un rastrillo autónomo para el arenero del gato, modelado en OpenSCAD e impreso en 3D (sí, en serio)
+
+---
+
+## 📫 Contacto
+
+Si tienes un Cisco C240 M5 que sea silencioso, escríbeme. Sé que es mentira, pero quiero creer.
